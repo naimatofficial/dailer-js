@@ -140,7 +140,7 @@ const WindowApp = () => {
 					</TabPanels>
 				</Tabs>
 			</Box>
-			{/* 
+
 			<Footer
 				sipServerAddress={sipServerAddress}
 				sipUsername={sipUsername}
@@ -154,7 +154,7 @@ const WindowApp = () => {
 				isOnline={isOnline}
 				setIsOnline={setIsOnline}
 				onHandleGoOffline={handleGoOffline}
-			/> */}
+			/>
 		</Grid>
 	);
 };

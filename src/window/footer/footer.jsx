@@ -1,5 +1,5 @@
 import { HStack, Image, Text } from '@chakra-ui/react';
-import jambonz from 'src/imgs/jambonz.svg';
+import weeamLogo from 'src/imgs/weeam_logo.png';
 import { useEffect, useState } from 'react';
 import JambonzSwitch from 'src/components/switch';
 import './styles.scss';
@@ -62,9 +62,16 @@ function Footer({
 				alignItems={'start'}
 				justify={'flex-end'}
 				flexWrap={'wrap'}
+				align={'center'}
 			>
 				<Text fontSize='14px'>Powered by</Text>
-				<Image src={jambonz} alt='jambonz Logo' w='91px' h='31px' />
+				<Image
+					src={weeamLogo}
+					alt='weeam Logo'
+					w='40px'
+					h='40px'
+					objectFit='contain'
+				/>
 			</HStack>
 		</HStack>
 	);
